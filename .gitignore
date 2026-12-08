@@ -1,0 +1,19 @@
+
+# Arquivos temporários do Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Ambientes virtuais
+.venv/
+venv/
+
+# Configurações locais e segredos
+.env
+.env.*
+!.env.example
+
+# Arquivos temporários
+*.log
+.pytest_cache/
+.ruff_cache/
